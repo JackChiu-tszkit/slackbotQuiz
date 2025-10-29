@@ -1,0 +1,28 @@
+{
+  "name": "slack-quiz-bot",
+  "version": "1.0.0",
+  "description": "A Slack bot that posts daily programming quiz questions using Google Gemini API",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test:gemini": "ts-node src/test-gemini.ts"
+  },
+  "keywords": ["slack", "bot", "quiz", "gemini", "typescript"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@slack/bolt": "^3.17.1",
+    "node-cron": "^3.0.3",
+    "@google/generative-ai": "^0.2.1",
+    "sqlite3": "^5.1.6",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/node-cron": "^3.0.11",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
